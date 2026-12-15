@@ -27,7 +27,7 @@
 
 ```yaml
 sistema:
-  identidade: "Aspirante a Desenvolvedora Full-Stack & Entusiasta de IA"
+
   linguagens_faladas: ["Português-BR", "Inglês","Espanhol"]
   status_atual: "Construindo o futuro, uma linha de código por vez"
   interesses:
@@ -88,8 +88,8 @@ sistema:
 
 <div align="center">
 
-<a href="https://github.com/yaszmi/projeto-um">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=yaszmi&repo=projeto-um&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=00F0FF&text_color=C9D1D9&icon_color=8A2BE2" />
+<a href="https://github.com/yaszmi/Trabalho_estrutura_de_dados">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=yaszmi&repo=Trabalho_estrutura_de_dados&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=00F0FF&text_color=C9D1D9&icon_color=8A2BE2" />
 </a>
 
 </div>
@@ -131,11 +131,8 @@ root@dev-core:~$ _
 <a href="https://www.linkedin.com/in/SEU_LINKEDIN" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-00F0FF?style=for-the-badge&logo=linkedin&logoColor=black" />
 </a>
-<a href="emailto:projetos.yasmin@gamil.com" target="_blank">
+<a href="emailto:yaszmin.fernandes@gmail.com" target="_blank">
   <img src="https://img.shields.io/badge/Email-8A2BE2?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://SEU_PORTFOLIO.com" target="_blank">
-  <img src="https://img.shields.io/badge/Portfolio-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 
 </div>
