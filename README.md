@@ -27,7 +27,7 @@
 
 ```yaml
 sistema:
-  identidade: "Desenvolvedora Full-Stack & Entusiasta de IA"
+
   idiomas: ["Português-BR", "Inglês", "Espanhol"]
   status_atual: "Construindo o futuro, uma linha de código por vez"
   interesses:
