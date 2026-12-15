@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- ============ BANNER PRINCIPAL — BOOT SEQUENCE ============ -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=260&section=header&text=SYSTEM%20ONLINE&fontSize=58&fontColor=00F0FF&animation=fadeIn&fontAlignY=38&desc=Initializing%20Developer%20Core...&descAlignY=58&descSize=18&descColor=8A8AFF" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=280&section=header&text=SYSTEM%20ONLINE&fontSize=60&fontColor=00F0FF&animation=fadeIn&fontAlignY=38&desc=Initializing%20Developer%20Core...&descAlignY=58&descSize=18&descColor=8A8AFF" width="100%"/>
 
 <!-- ============ TYPING ANIMATION ============ -->
-<a href="https://github.com/yaszmi">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=900&color=00F0FF&center=true&vCenter=true&width=650&lines=%3E+Booting...;%3E+Loading+dev.protocols%5B*%5D;%3E+Welcome%2C+I+am+Yasmin;%3E+Full-Stack+%7C+AI+%7C+Cybersecurity;%3E+Status%3A+ONLINE+%E2%9C%94" alt="Typing SVG" />
+<a href="#">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=900&color=00F0FF&center=true&vCenter=true&width=650&lines=%3E+Booting...;%3E+Loading+dev.protocols%5B*%5D;%3E+Welcome%2C+I+am+a-class+Dev;%3E+Full-Stack+%7C+AI+%7C+Systems+Engineer;%3E+Status%3A+ONLINE+%E2%9C%94" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -16,24 +16,148 @@
 
 </div>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%" height="4px"/>
 
 <!-- ============ SOBRE MIM ============ -->
 ## `<` SOBRE_MIM `/>`
 
 <table>
-  <tr>
-    <td width="58%" valign="top">
+<tr>
+<td width="60%" valign="top">
 
 ```yaml
 sistema:
-
-  idiomas: ["Português-BR", "Inglês", "Espanhol"]
+  identidade: "Aspirante a Desenvolvedora Full-Stack & Entusiasta de IA"
+  linguagens_faladas: ["Português-BR", "Inglês","Espanhol"]
   status_atual: "Construindo o futuro, uma linha de código por vez"
   interesses:
-    - Inteligência Artificial & Machine Learning
-    - Cybersecurity | Blue Team
-    - Automação & Robótica
+- Inteligência Artificial & Machine Learning
+- Cyrbersecurity | Blue Team
+- Automação & Robótica 
   filosofia: >
     "Código é a linguagem através da qual
      transformamos ideias em realidade."
+```
+
+</td>
+
+</table>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%" height="4px"/>
+
+<!-- ============ TECH STACK ============ -->
+## `<` TECH_STACK `/>`
+
+<div align="center">
+
+### ⚙️ Linguagens
+<img src="https://skillicons.dev/icons?i=js,python,java,cpp,c,&theme=dark" /><br/><br/>
+
+### 🛠️ Backend
+<img src="https://skillicons.dev/icons?i=nodejs,django,&theme=dark" /><br/><br/>
+
+### 🗄️ Banco de Dados
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,supabase,firebase&theme=dark" /><br/><br/>
+
+### ☁️ DevOps & Cloud
+<img src="https://skillicons.dev/icons?i=docker,aws,azure,&theme=dark" /><br/><br/>
+
+</div>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%" height="4px"/>
+
+<!-- ============ FERRAMENTAS ============ -->
+## `<` FERRAMENTAS_E_ARSENAL `/>`
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,linux,notion,&theme=dark" />
+
+<br/><br/>
+
+![Neovim](https://img.shields.io/badge/Neovim-00F0FF?style=for-the-badge&logo=neovim&logoColor=black)
+![Terminal](https://img.shields.io/badge/Terminal-000000?style=for-the-badge&logo=windowsterminal&logoColor=00F0FF)
+![Obsidian](https://img.shields.io/badge/Obsidian-8A2BE2?style=for-the-badge&logo=obsidian&logoColor=white)
+
+</div>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%" height="4px"/>
+
+<!-- ============ PROJETOS EM CARDS ============ -->
+## `<` PROJETOS_EM_DESTAQUE `/>`
+
+<div align="center">
+
+<a href="https://github.com/yaszmi/projeto-um">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=yaszmi&repo=projeto-um&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=00F0FF&text_color=C9D1D9&icon_color=8A2BE2" />
+</a>
+
+</div>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%" height="4px"/>
+
+<!-- ============ OBJETIVOS ATUAIS - TERMINAL ============ -->
+## `<` OBJETIVOS_ATUAIS `/>`
+
+```bash
+root@dev-core:~$ cat objetivos_2026.log
+
+[▓▓▓▓▓▓▓▓░░] 80%  Aprofundar em IA generativa e LLMs
+[▓▓▓░░░░░░░] 30%  Certificação em Cloud (AWS/GCP)
+
+root@dev-core:~$ echo "Compilando futuro..." 
+> Compilando futuro... [OK]
+root@dev-core:~$ _
+```
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%" height="4px"/>
+
+<!-- ============ SNAKE CONTRIBUTION ============ -->
+## `<` MAPA_DE_CONTRIBUIÇÕES `/>`
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/yaszmi/yaszmi/output/github-contribution-grid-snake-dark.svg" width="100%" />
+
+</div>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%" height="4px"/>
+
+<!-- ============ REDES SOCIAIS ============ -->
+## `<` CANAIS_DE_COMUNICAÇÃO `/>`
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/SEU_LINKEDIN" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-00F0FF?style=for-the-badge&logo=linkedin&logoColor=black" />
+</a>
+<a href="emailto:projetos.yasmin@gamil.com" target="_blank">
+  <img src="https://img.shields.io/badge/Email-8A2BE2?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://SEU_PORTFOLIO.com" target="_blank">
+  <img src="https://img.shields.io/badge/Portfolio-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+
+</div>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%" height="4px"/>
+
+<!-- ============ RODAPÉ ============ -->
+<div align="center">
+
+```
+root@dev-core:~$ shutdown --sequence
+> Salvando estado... [OK]
+> Encerrando conexão segura... [OK]
+> Obrigado pela visita, humano. 🖖
+```
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=4000&pause=1200&color=8A8AFF&center=true&vCenter=true&width=500&lines=%22Talk+is+cheap.+Show+me+the+code.%22+-+Linus+Torvalds" />
+
+<br/>
+
+![Visitor Badge](https://img.shields.io/badge/dynamic/json?color=00F0FF&label=CONEX%C3%95ES%20REGISTRADAS&style=for-the-badge&query=%24.count&url=https%3A%2F%2Fapi.countapi.xyz%2Fhit%2Fyaszmi%2Freadme)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" width="100%"/>
+
+</div>
